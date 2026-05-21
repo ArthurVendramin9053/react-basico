@@ -3,10 +3,10 @@ import './App.css';
 function Cabecalho() {
   return <nav class="navbar bg-body-tertiary">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">
+   
       <img src="./logolixo.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top"/>
       Sacos de Lixo Premium
-    </a>
+    
   </div>
   <br/><br/><br/>
 </nav>; 
